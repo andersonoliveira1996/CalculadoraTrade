@@ -1,0 +1,334 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "css/bootstrap/bootstrap.min.css",
+      "AssetFile": "css/bootstrap/bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "68"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap/bootstrap.min.evfap302im.css",
+      "AssetFile": "css/bootstrap/bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "68"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "evfap302im"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE="
+        },
+        {
+          "Name": "label",
+          "Value": "css/bootstrap/bootstrap.min.css"
+        }
+      ]
+    },
+    {
+      "Route": "css/fulltrader-theme.52sfm2ffvc.css",
+      "AssetFile": "css/fulltrader-theme.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3185"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 14:10:55 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "52sfm2ffvc"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM="
+        },
+        {
+          "Name": "label",
+          "Value": "css/fulltrader-theme.css"
+        }
+      ]
+    },
+    {
+      "Route": "css/fulltrader-theme.css",
+      "AssetFile": "css/fulltrader-theme.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3185"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 14:10:55 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.36lbmq7yqa.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1358"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "36lbmq7yqa"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8="
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1358"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8="
+        }
+      ]
+    },
+    {
+      "Route": "js/fulltrader-theme.js",
+      "AssetFile": "js/fulltrader-theme.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "834"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:32 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w="
+        }
+      ]
+    },
+    {
+      "Route": "js/fulltrader-theme.pkmyz2qbso.js",
+      "AssetFile": "js/fulltrader-theme.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "834"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:32 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pkmyz2qbso"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w="
+        },
+        {
+          "Name": "label",
+          "Value": "js/fulltrader-theme.js"
+        }
+      ]
+    }
+  ]
+}

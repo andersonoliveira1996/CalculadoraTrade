@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\BacktesterFulltrader.BlazorServer.props" />
+</Project>

@@ -1,0 +1,52 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/BacktesterFulltrader.BlazorServer/css/bootstrap/bootstrap.min.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\bootstrap\bootstrap.min.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-2pN\u002BUXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"68"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00222pN\u002BUXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 13 Aug 2025 19:24:34 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BacktesterFulltrader.BlazorServer/css/bootstrap/bootstrap.min.evfap302im.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\bootstrap\bootstrap.min.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"evfap302im"},{"Name":"integrity","Value":"sha256-2pN\u002BUXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE="},{"Name":"label","Value":"_content/BacktesterFulltrader.BlazorServer/css/bootstrap/bootstrap.min.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"68"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00222pN\u002BUXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE=\u0022"},{"Name":"Last-Modified","Value":"Wed, 13 Aug 2025 19:24:34 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BacktesterFulltrader.BlazorServer/css/fulltrader-theme.52sfm2ffvc.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\fulltrader-theme.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"52sfm2ffvc"},{"Name":"integrity","Value":"sha256-zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM="},{"Name":"label","Value":"_content/BacktesterFulltrader.BlazorServer/css/fulltrader-theme.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3185"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 14 Aug 2025 14:10:55 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BacktesterFulltrader.BlazorServer/css/fulltrader-theme.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\fulltrader-theme.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3185"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 14 Aug 2025 14:10:55 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BacktesterFulltrader.BlazorServer/css/site.36lbmq7yqa.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"36lbmq7yqa"},{"Name":"integrity","Value":"sha256-FVL/ZMyU3F\u002BLRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8="},{"Name":"label","Value":"_content/BacktesterFulltrader.BlazorServer/css/site.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1358"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022FVL/ZMyU3F\u002BLRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8=\u0022"},{"Name":"Last-Modified","Value":"Wed, 13 Aug 2025 19:24:34 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BacktesterFulltrader.BlazorServer/css/site.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-FVL/ZMyU3F\u002BLRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1358"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022FVL/ZMyU3F\u002BLRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8=\u0022"},{"Name":"Last-Modified","Value":"Wed, 13 Aug 2025 19:24:34 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BacktesterFulltrader.BlazorServer/js/fulltrader-theme.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\fulltrader-theme.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"834"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w=\u0022"},{"Name":"Last-Modified","Value":"Wed, 13 Aug 2025 19:24:32 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BacktesterFulltrader.BlazorServer/js/fulltrader-theme.pkmyz2qbso.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\fulltrader-theme.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"pkmyz2qbso"},{"Name":"integrity","Value":"sha256-yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w="},{"Name":"label","Value":"_content/BacktesterFulltrader.BlazorServer/js/fulltrader-theme.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"834"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w=\u0022"},{"Name":"Last-Modified","Value":"Wed, 13 Aug 2025 19:24:32 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

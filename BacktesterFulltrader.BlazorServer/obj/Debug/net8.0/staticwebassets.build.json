@@ -1,0 +1,434 @@
+{
+  "Version": 1,
+  "Hash": "uL2CTT9WI08vISd1dY7ZP+nmS1iqlhwGgAIw8fWK3Ok=",
+  "Source": "BacktesterFulltrader.BlazorServer",
+  "BasePath": "_content/BacktesterFulltrader.BlazorServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BacktesterFulltrader.BlazorServer\\wwwroot",
+      "Source": "BacktesterFulltrader.BlazorServer",
+      "ContentRoot": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\",
+      "BasePath": "_content/BacktesterFulltrader.BlazorServer",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "SourceId": "BacktesterFulltrader.BlazorServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\",
+      "BasePath": "_content/BacktesterFulltrader.BlazorServer",
+      "RelativePath": "css/bootstrap/bootstrap.min#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "evfap302im",
+      "Integrity": "2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Identity": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\fulltrader-theme.css",
+      "SourceId": "BacktesterFulltrader.BlazorServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\",
+      "BasePath": "_content/BacktesterFulltrader.BlazorServer",
+      "RelativePath": "css/fulltrader-theme#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "52sfm2ffvc",
+      "Integrity": "zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\fulltrader-theme.css"
+    },
+    {
+      "Identity": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\site.css",
+      "SourceId": "BacktesterFulltrader.BlazorServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\",
+      "BasePath": "_content/BacktesterFulltrader.BlazorServer",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "36lbmq7yqa",
+      "Integrity": "FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\js\\fulltrader-theme.js",
+      "SourceId": "BacktesterFulltrader.BlazorServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\",
+      "BasePath": "_content/BacktesterFulltrader.BlazorServer",
+      "RelativePath": "js/fulltrader-theme#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pkmyz2qbso",
+      "Integrity": "yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\fulltrader-theme.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/bootstrap/bootstrap.min.css",
+      "AssetFile": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "68"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap/bootstrap.min.evfap302im.css",
+      "AssetFile": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "68"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "evfap302im"
+        },
+        {
+          "Name": "label",
+          "Value": "css/bootstrap/bootstrap.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2pN+UXJAqYQN2iKfKC8E6Y4VzjdN5i7bkBFGxD29rNE="
+        }
+      ]
+    },
+    {
+      "Route": "css/fulltrader-theme.52sfm2ffvc.css",
+      "AssetFile": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\fulltrader-theme.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3185"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 14:10:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "52sfm2ffvc"
+        },
+        {
+          "Name": "label",
+          "Value": "css/fulltrader-theme.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM="
+        }
+      ]
+    },
+    {
+      "Route": "css/fulltrader-theme.css",
+      "AssetFile": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\fulltrader-theme.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3185"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 14 Aug 2025 14:10:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zQmLyXoUfehTri33e/0JX/ZjC7JYbElGIyQGce5bDAM="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.36lbmq7yqa.css",
+      "AssetFile": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1358"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "36lbmq7yqa"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1358"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-FVL/ZMyU3F+LRhfDAJgyM0Bcgz8tRLs7fr6eNfpJvA8="
+        }
+      ]
+    },
+    {
+      "Route": "js/fulltrader-theme.js",
+      "AssetFile": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\js\\fulltrader-theme.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "834"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w="
+        }
+      ]
+    },
+    {
+      "Route": "js/fulltrader-theme.pkmyz2qbso.js",
+      "AssetFile": "C:\\Users\\aosilverio\\Desktop\\PCT\\BacktesterFulltrader.BlazorServer\\wwwroot\\js\\fulltrader-theme.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "834"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 13 Aug 2025 19:24:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pkmyz2qbso"
+        },
+        {
+          "Name": "label",
+          "Value": "js/fulltrader-theme.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yVGPZTfrVjFGjw2zpNnerer5hqw7Ri4aAi8y2jqrd/w="
+        }
+      ]
+    }
+  ]
+}

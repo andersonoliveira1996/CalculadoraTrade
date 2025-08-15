@@ -1,0 +1,284 @@
+@page "/"
+@inject Services.MockGameService GameService
+
+<h1>Backtester – Fulltrader (Mock)</h1>
+
+<div class="grid grid-2" style="grid-template-columns: 300px 1fr; align-items:start;">
+	<!-- Left panel -->
+	<aside class="card sticky">
+		<h3 style="margin-top:0;">Jogos do Período</h3>
+		<div class="text-muted" style="margin-bottom: .5rem;">Lista green/red</div>
+
+		@foreach (var j in Jogos)
+		{
+			<div class="card" style="padding:.5rem 0.75rem; border-radius:12px; margin-bottom:.5rem; border-color:@(j.Resultado=="green"?"#a7f3d0":"#fecaca"); background:@(j.Resultado=="green"?"#ecfdf5":"#fef2f2"); color:@(j.Resultado=="green"?"#065f46":"#991b1b");">
+				<div style="font-weight:600;">@j.Casa x @j.Fora</div>
+				<div class="text-muted">Placar @j.Placar</div>
+				<div class="text-muted">Back @j.OddBack:F2 • Lay @j.OddLay:F2</div>
+			</div>
+		}
+	</aside>
+
+	<!-- Main -->
+	<section>
+		<div class="card">
+			<div class="grid grid-4">
+				<div>
+					<div class="text-muted">Filtro</div>
+					<select class="select" @bind="Filtro">
+						<option>Lay BTTS Não</option>
+						<option>Back Over 0.5 HT</option>
+						<option>Lay Under 2.5</option>
+						<option>Back Ambas Marcam</option>
+					</select>
+				</div>
+
+				<div>
+					<div class="text-muted">Mercados</div>
+					<select class="select" @bind="Mercado">
+						<option>Match Odds Casa</option>
+						<option>Match Odds Visitante</option>
+						<option>Match Odds Empate</option>
+						<option>Over 0.5 FT</option>
+						<option>Over 1.5 FT</option>
+						<option>Over 0.5 HT</option>
+						<option>Over 1.5 HT</option>
+						<option>Correct Score</option>
+						<option>BTTS</option>
+					</select>
+				</div>
+
+
+
+				<div>
+					<div class="text-muted">Tipo de Odd</div>
+					<select class="select" @bind="TipoOdd">
+						<option>Back</option>
+						<option>Lay</option>
+						<option>Ambas</option>
+					</select>
+				</div>
+				<div>
+					<div class="text-muted">Período</div>
+					<select class="select" @bind="Periodo">
+						<option>Hoje</option>
+						<option>Últimos 7 dias</option>
+						<option>Últimos 30 dias</option>
+					</select>
+				</div>
+				<div>
+					<div class="text-muted">Stake (Back) / Responsabilidade (Lay)</div>
+					<input class="input" type="number" min="0" step="1" @bind="Stake" />
+				</div>
+			</div>
+
+			<div style="display:flex; justify-content:space-between; align-items:center; margin-top:.75rem;">
+				<small class="text-muted">No <b>Lay</b>, lucro do green = responsabilidade / (odd − 1). Prejuízo do red = responsabilidade.</small>
+				<button class="btn" @onclick="Calcular">Calcular</button>
+			</div>
+		</div>
+
+		<div class="card" style="margin-top:1rem;">
+			<div style="display:flex; justify-content:space-between; align-items:center;">
+				<div class="text-muted">Resultados – @Filtro</div>
+				<small class="text-muted">
+					Base: @Stake.ToString("C2") (@(TipoOdd == "Back" ? "stake" : TipoOdd == "Lay" ? "responsabilidade" : "stake & responsabilidade"))
+				</small>
+			</div>
+
+			<table class="table" style="margin-top:.5rem;">
+				<thead>
+					<tr>
+						<th>Jogo</th>
+						<th>Placar</th>
+						@if (ShowBack)
+						{
+							<th class="text-right">Odd Back</th>
+							<th class="text-right">Lucro Back (e %)</th>
+						}
+						@if (ShowLay)
+						{
+							<th class="text-right">Odd Lay</th>
+							<th class="text-right" title="Resp / (odd−1)">Stake Lay</th>
+							<th class="text-right">Lucro Lay (e %)</th>
+						}
+					</tr>
+				</thead>
+				<tbody>
+					@if (IsCalculated)
+					{
+						@foreach (var r in Resultados)
+						{
+							<tr>
+								<td>
+									<div style="font-weight:600; color:#0f172a;">@r.Jogo</div>
+									<div class="text-muted"><span class="badge @(r.Green? "green" : "red")">@(r.Green ? "Green" : "Red")</span></div>
+								</td>
+								<td class="text-muted">@r.Placar</td>
+
+								@if (ShowBack)
+								{
+									<td class="text-right">@r.OddBack</td>
+									<td class="text-right">
+										<span class="@(r.BackLucro >= 0 ? "text-green" : "text-red")">
+											@(r.BackLucro >= 0 ? "+" : "-")@Math.Abs(r.BackLucro).ToString("C2")
+										</span>
+										<small class="text-muted">(@(r.BackROI >= 0 ? "+" : "-")@Math.Abs(r.BackROI * 100).ToString("F2")%)</small>
+									</td>
+								}
+
+								@if (ShowLay)
+								{
+									<td class="text-right">@r.OddLay</td>
+									<td class="text-right">@((r.LayStake ?? 0).ToString("C2"))</td>
+									<td class="text-right">
+										<span class="@(r.LayLucro >= 0 ? "text-green" : "text-red")">
+											@(r.LayLucro >= 0 ? "+" : "-")@Math.Abs(r.LayLucro).ToString("C2")
+										</span>
+										<small class="text-muted">(@(r.LayROI >= 0 ? "+" : "-")@Math.Abs(r.LayROI * 100).ToString("F2")%)</small>
+									</td>
+								}
+							</tr>
+						}
+					}
+					else
+					{
+						<tr><td colspan="8" class="text-muted">Preencha os campos e clique em Calcular.</td></tr>
+					}
+				</tbody>
+			</table>
+
+			@if (IsCalculated)
+			{
+				<div style="display:flex; justify-content:space-between; align-items:center; margin-top:.5rem; flex-wrap:wrap; gap:.5rem;">
+					<div class="text-muted">
+						Total jogos: @Resultados.Count • Greens: @Resultados.Count(r => r.Green) • Reds: @Resultados.Count(r => !r.Green)
+					</div>
+					<div style="display:flex; gap:1rem;">
+						@if (ShowBack)
+						{
+							<div>
+								<span class="text-muted">Acumulado Back: </span>
+								<b class="@(TotalBack >= 0 ? "text-green" : "text-red")">@TotalBack.ToString("C2")</b>
+							</div>
+						}
+						@if (ShowLay)
+						{
+							<div>
+								<span class="text-muted">Acumulado Lay: </span>
+								<b class="@(TotalLay >= 0 ? "text-green" : "text-red")">@TotalLay.ToString("C2")</b>
+							</div>
+						}
+					</div>
+				</div>
+			}
+		</div>
+	</section>
+</div>
+
+@code {
+
+
+
+	// State
+	string Filtro { get; set; } = "Lay BTTS Não";
+
+	string Mercado { get; set; } = "Mercado";
+	string TipoOdd { get; set; } = "Lay"; // Back | Lay | Ambas
+	string Periodo { get; set; } = "Hoje";
+	decimal Stake { get; set; } = 100m;
+	bool IsCalculated { get; set; } = false;
+
+	List<Services.Game> Jogos = new();
+	List<ResultadoLinha> Resultados = new();
+
+	bool ShowBack => TipoOdd != "Lay";
+	bool ShowLay => TipoOdd != "Back";
+
+	decimal TotalBack => Resultados.Sum(r => r.BackLucro);
+	decimal TotalLay => Resultados.Sum(r => r.LayLucro);
+
+	protected override void OnInitialized()
+	{
+		Jogos = GameService.GetByPeriodo(Periodo);
+	}
+
+	void Calcular()
+	{
+		// refresh jogos por período mock
+		Jogos = GameService.GetByPeriodo(Periodo);
+
+		Resultados = Jogos.Select(j =>
+		{
+			var isGreen = j.Resultado == "green";
+
+			// Back: lucro_green = stake * (odd - 1); red = -stake
+			decimal backLucro = 0m;
+			decimal backRoi = 0m;
+			if (ShowBack)
+			{
+				backLucro = isGreen ? Stake * ((decimal)j.OddBack - 1m) : -Stake;
+				backRoi = Stake == 0 ? 0 : backLucro / Stake;
+			}
+
+			// Lay:
+			// stakeEquivalente = responsabilidade / (odd - 1)
+			// lucro_green = stakeEquivalente; red = -responsabilidade
+			decimal? layStakeEq = null;
+			decimal layLucro = 0m;
+			decimal layRoi = 0m;
+			if (ShowLay)
+			{
+				layStakeEq = (decimal)(Stake) / ((decimal)j.OddLay - 1m);
+				layLucro = isGreen ? (layStakeEq ?? 0m) : -Stake;
+				layRoi = Stake == 0 ? 0 : (layLucro / Stake);
+			}
+
+			return new ResultadoLinha
+				{
+					Jogo = $"{j.Casa} x {j.Fora}",
+					Placar = j.Placar,
+					OddBack = (decimal)j.OddBack,
+					OddLay = (decimal)j.OddLay,
+					BackLucro = backLucro,
+					BackROI = backRoi,
+					LayStake = layStakeEq,
+					LayLucro = layLucro,
+					LayROI = layRoi,
+					Green = isGreen
+				};
+		}).ToList();
+
+		IsCalculated = true;
+		StateHasChanged();
+	}
+
+	// Models
+	public class ResultadoLinha
+	{
+		public string Jogo { get; set; } = "";
+		public string Placar { get; set; } = "";
+		public decimal OddBack { get; set; }
+		public decimal OddLay { get; set; }
+		public decimal BackLucro { get; set; }
+		public decimal BackROI { get; set; }
+		public decimal? LayStake { get; set; }
+		public decimal LayLucro { get; set; }
+		public decimal LayROI { get; set; }
+		public bool Green { get; set; }
+	}
+
+	public class Game
+	{
+		public int Id { get; set; }
+		public string Campeonato { get; set; } = "";
+		public string Casa { get; set; } = "";
+		public string Fora { get; set; } = "";
+		public string Placar { get; set; } = "";
+		public double OddBack { get; set; }
+		public double OddLay { get; set; }
+		public string Resultado { get; set; } = "green"; // green|red
+		public DateTime Data { get; set; }
+
+	}
+}

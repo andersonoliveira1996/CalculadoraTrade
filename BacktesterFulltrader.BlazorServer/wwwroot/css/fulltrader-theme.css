@@ -1,0 +1,159 @@
+:root {
+    --bg-color: #F8FAFC;
+    --sidebar-bg-color: #1A202C;
+    --sidebar-text-color: #A0AEC0;
+    --sidebar-active-color: #63B3ED;
+    --main-bg-color: #FFFFFF;
+    --text-color: #2D3748;
+    --border-color: #E2E8F0;
+    --card-shadow: rgba(0, 0, 0, 0.05);
+    --accent-color: #4299E1;
+    --accent-hover: #3182CE;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* -------------------- */
+/* Barra Lateral (Sidebar) */
+/* -------------------- */
+.sidebar {
+    width: 250px;
+    background-color: var(--sidebar-bg-color);
+    color: var(--sidebar-text-color);
+    padding: 2rem 0;
+    box-shadow: 2px 0 6px var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    text-align: center;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+    .sidebar-header h2 {
+        color: #FFFFFF;
+        margin: 0;
+        font-size: 1.5rem;
+    }
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0;
+}
+
+.sidebar-nav li {
+    position: relative;
+}
+
+.sidebar-nav a {
+    color: var(--sidebar-text-color);
+    text-decoration: none;
+    display: block;
+    padding: 1rem 2rem;
+    border-left: 4px solid transparent;
+}
+
+    .sidebar-nav a:hover {
+        color: #FFFFFF;
+        background-color: rgba(255, 255, 255, 0.05);
+    }
+
+.sidebar-nav li.active a {
+    color: var(--sidebar-active-color);
+    background-color: rgba(99, 179, 237, 0.1);
+    border-left-color: var(--sidebar-active-color);
+}
+
+/* -------------------- */
+/* Conteúdo Principal (Main Content) */
+/* -------------------- */
+.main-content {
+    flex: 1;
+    padding: 2rem;
+}
+
+.main-header {
+    margin-bottom: 2rem;
+}
+
+    .main-header h1 {
+        font-size: 2rem;
+        margin: 0;
+    }
+
+/* -------------------- */
+/* Componentes */
+/* -------------------- */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: var(--main-bg-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px var(--card-shadow);
+    padding: 1.5rem;
+}
+
+    .card:hover {
+        /* O efeito de hover não terá mais transição, será instantâneo */
+    }
+
+/* -------------------- */
+/* Responsividade */
+/* -------------------- */
+@media (max-width: 768px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 1rem;
+        box-shadow: 0 2px 6px var(--card-shadow);
+    }
+
+    .sidebar-header {
+        border-bottom: none;
+        padding-bottom: 1rem;
+    }
+
+    .sidebar-nav ul {
+        display: flex;
+        justify-content: space-around;
+        margin: 0;
+    }
+
+    .sidebar-nav a {
+        padding: 0.5rem 1rem;
+        text-align: center;
+        border-left: none;
+        border-bottom: 4px solid transparent;
+    }
+
+    .sidebar-nav li.active a {
+        border-left: none;
+        border-bottom-color: var(--sidebar-active-color);
+    }
+
+    .main-content {
+        padding: 1rem;
+    }
+}

@@ -1,0 +1,4 @@
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\fulltrader-theme.css
+wwwroot\css\site.css
+wwwroot\js\fulltrader-theme.js
